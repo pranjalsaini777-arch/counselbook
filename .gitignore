@@ -1,0 +1,10 @@
+.venv/
+.models/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+*.sqlite3
+work/
+outputs/*
+!outputs/persona-findings.md

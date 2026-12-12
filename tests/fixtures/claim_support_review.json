@@ -1,0 +1,113 @@
+{
+  "reviewed_on": "2026-12-10",
+  "claims": {
+    "complaint-written": {
+      "sha256": "cb650937501b2ff452720c0076abab7e986b9e583a149deb4b83896130c4dddd",
+      "support": "India Code Section 2(6) opens with a written allegation seeking relief under the Act."
+    },
+    "complaint-grounds": {
+      "sha256": "5c64a5a58ebe6db5c56cad8c91845742f83c69a4eb7e5774f2e1a3674ef93dc5",
+      "support": "Clauses (i) to (iii) cover unfair or restrictive practices, defects in goods, and deficiencies in services. These are examples."
+    },
+    "rights-safety": {
+      "sha256": "3e898287d04454a4b829ad2af4c590820613c45e2c29babd774d18ce81d34aa6",
+      "support": "Clause (i) concerns protection from marketing hazards, including services."
+    },
+    "rights-information": {
+      "sha256": "1c7df680187fdd80dcc23b54fcf20a11c432eb97493f91f15fdfddd41860ca00",
+      "support": "Clause (ii) names quality and price and links disclosure to protection against unfair trade practices."
+    },
+    "rights-voice": {
+      "sha256": "f439cabbf6dfa2bbe6c4b9ce8fa87e8d83fb9eb7793ed0c70a369bea1cb8fd57",
+      "support": "Clauses (iv) and (v) provide the opportunity to be heard and redress for unfair or restrictive practices."
+    },
+    "rights-choice-awareness": {
+      "sha256": "eb68e99826a8031393eaa4dab2bd2142d066d32a486624384a8c0f1583a5c8c4",
+      "support": "Clause (iii) qualifies competitive choice with where possible. Clause (vi) lists awareness."
+    },
+    "filing-consumer-association": {
+      "sha256": "c92e93a362b7ed072688c101bc5a366818fca37dd09e3faf680269fffad3ad95",
+      "support": "Clauses (a), (b), and (d) name eligible consumers, recognised associations, the central and state governments, and the Central Authority."
+    },
+    "filing-group": {
+      "sha256": "99e7666880b86f99ac770ae4917ff5779540c80ad6a6ae359ba11f93666eca99",
+      "support": "Clause (c) requires a shared interest and the Commission's permission for representative filing."
+    },
+    "filing-electronic": {
+      "sha256": "abd8e8ffe5324fcb17ec2e21e07d769c092f734ddac7db2579b69b6769a5b6df",
+      "support": "The proviso to subsection (1) permits filing electronically in the prescribed manner."
+    },
+    "nch-phone": {
+      "sha256": "1262e20bf1725310d68d36284967b3d63a7d1061d0db9f0ca0f8beff353bcd82",
+      "support": "The first paragraph describes pre-litigation help and identifies 1915 as toll-free."
+    },
+    "nch-portal": {
+      "sha256": "39f9f8339141d2a2d6015198e08076f3e507f3f38e7d026a6d79ce6d4af10077",
+      "support": "The second paragraph lists the consumerhelpline.gov.in portal as a registration channel."
+    },
+    "rules-index": {
+      "sha256": "75b9322d4ca0ac244175e6bdcbd9086c27936006013a1e0ab980d9086bfd17bc",
+      "support": "The Department index lists the Act, rules, notifications and later amendments in separate entries."
+    },
+    "remedies-repair-replace": {
+      "sha256": "1000cc3335c9ae4597aa716807b414f637cb6b2d77762d8b13d9835f1245b6b0",
+      "support": "The opening condition and Section 39(1)(a), (b), and (f) support fixing defects or replacing goods when a defect is established."
+    },
+    "remedies-refund": {
+      "sha256": "e0056131d34a6e8a0c7a5d435a17e01faa39bc39e833d703c239faf692a1f5a7",
+      "support": "Section 39(1)(c) permits returning the price or charges and leaves interest to the Commission's decision."
+    },
+    "remedies-compensation": {
+      "sha256": "ea0a9d681eb716edab47ff0b90aee37d4136afeade43367360416fc861b7eda2",
+      "support": "Section 39(1)(d) addresses loss or injury from negligence, and (e) covers compensation in a product liability action."
+    },
+    "deadline-general": {
+      "sha256": "c9a411ec886d901f85d1109af80d12ff1441fb2c6e32443776875377cd121444",
+      "support": "Section 69(1) measures two years from accrual of the cause of action."
+    },
+    "deadline-late": {
+      "sha256": "4333d271ecfd0da12a571ed3d6d8a1a24565d47d479f700a46aab59da881476f",
+      "support": "Section 69(2) and the proviso require sufficient cause and that the Commission record why it excuses the delay."
+    },
+    "threshold-district": {
+      "sha256": "d247cdf308e3d87caf41bb959769f09ded64092240e5e6f9bb3d990b3ed18bf5",
+      "support": "Rule 3 uses the amount paid and includes exactly 50 lakh in the District band."
+    },
+    "threshold-state": {
+      "sha256": "f83bf40933709f669a70f1a526484793452540dc2f5b700bc7efd6bdebf73353",
+      "support": "Rule 4 excludes exactly 50 lakh from the State band and includes exactly 2 crore."
+    },
+    "threshold-national": {
+      "sha256": "fec1a2c764aea318ca85113222231b80b6e137c7b46526a7e9542fa273335764",
+      "support": "Rule 5 puts the National band strictly above 2 crore."
+    },
+    "nch-hours": {
+      "sha256": "394fef198dd44acb24b1476d95ac0714f84914140ccbd6ec272bbf298e856792",
+      "support": "The live-call timetable lists 8 a.m. to 8 p.m. all seven days and excludes national holidays."
+    },
+    "nch-callback": {
+      "sha256": "c53c3cdf466dc4e73e81e4ecd2938eb55d96382b5c479e825754296f07376dab",
+      "support": "The sentence after the live-call timetable separately lists the overnight callback facility."
+    },
+    "nch-messaging": {
+      "sha256": "59803185c3b693a0baced4a25d42e31221c93129550225c4ff1b6e90f7c87cbf",
+      "support": "The grievances paragraph lists the same number for WhatsApp and SMS."
+    },
+    "nch-email": {
+      "sha256": "b21b1dd8d4a069bcb2b1b7abc24913de0c6632d6395a7c1462555333b0c49601",
+      "support": "The grievances paragraph lists this specific email address as a registration channel."
+    },
+    "marketplace-nonconforming": {
+      "sha256": "bf3d0a86ba50e3b19ab6d179df777788aea0fac218b9b90a4203f70909084173",
+      "support": "Rule 6(3) names sellers on marketplaces, return or refund obligations, and the nonconforming goods or services conditions."
+    },
+    "marketplace-late": {
+      "sha256": "0090d0c9b9028e95116b573450c7811fd111b770c54a47c5ee1c47179d1d216b",
+      "support": "Rule 6(3) also covers delays beyond the scheduled delivery, and its proviso excludes delays due to force majeure."
+    },
+    "amendment-start": {
+      "sha256": "dd800b368ea82830874add4d5ff4f5a973c63ed6a651db3864701eecea3d1e29",
+      "support": "The final paragraph of PIB release 2308759 explicitly identifies 1 January 2027 as the commencement date."
+    }
+  }
+}

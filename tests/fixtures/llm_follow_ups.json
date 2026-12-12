@@ -1,0 +1,86 @@
+[
+  [
+    "consumer",
+    "What is the deadline to file a consumer complaint?",
+    "Is my chance gone now?",
+    "Can I file a consumer complaint late after the deadline?",
+    "deadline-late"
+  ],
+  [
+    "traffic",
+    "Do passengers need seat belts?",
+    "And the little ones in the back?",
+    "What child restraints are required under Section 194B of the Motor Vehicles Act?",
+    "traffic-child-restraint"
+  ],
+  [
+    "criminal",
+    "Can I report a cognizable offence and get an FIR?",
+    "Can I keep one for my records?",
+    "Can the victim get a free copy of the FIR?",
+    "criminal-fir-copy"
+  ],
+  [
+    "rti",
+    "How do I apply for RTI?",
+    "When should I start chasing them?",
+    "How long does an RTI response take?",
+    "rti-deadline"
+  ],
+  [
+    "family",
+    "What are the conditions for divorce by mutual consent?",
+    "Must we sit it out?",
+    "Can the waiting period for mutual consent divorce under the Hindu Marriage Act be waived?",
+    "family-waiting-waiver"
+  ],
+  [
+    "property",
+    "Does RERA require project registration?",
+    "Can I check what they're proposing to build?",
+    "Can an allottee see the layout plans and construction schedule under RERA?",
+    "property-allottee-information"
+  ],
+  [
+    "employment",
+    "How much maternity leave is available?",
+    "Can I express milk during my shift?",
+    "How many nursing breaks do employees get after returning to work?",
+    "employment-nursing-breaks"
+  ],
+  [
+    "cyber",
+    "What is online financial fraud?",
+    "Where do I go for help with that?",
+    "Where can I report online financial fraud?",
+    "cyber-reporting"
+  ],
+  [
+    "contracts",
+    "What makes a valid contract?",
+    "Can just anyone put their name to it?",
+    "Who is competent to contract under the Indian Contract Act?",
+    "contracts-capacity"
+  ],
+  [
+    "corporate",
+    "What is a One Person Company?",
+    "When the paperwork goes through, what changes?",
+    "What is the effect of company registration under the Companies Act?",
+    "corporate-effect"
+  ],
+  [
+    "environment",
+    "Who sets emission standards?",
+    "Can they make the operators cease production?",
+    "Can the central government shut down a factory under the Environment Protection Act?",
+    "environment-directions"
+  ],
+  [
+    "ip",
+    "How long does copyright last for a novel?",
+    "What if it comes out when the writer is no longer alive?",
+    "How long does copyright last when a novel is first published after the author dies?",
+    "ip-copyright-posthumous"
+  ]
+]

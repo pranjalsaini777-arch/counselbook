@@ -1,0 +1,243 @@
+{
+  "reviewed_on": "2026-12-10",
+  "claims": {
+    "traffic-licence": {
+      "sha256": "66774e6d87e745c42bdcbac01ee628ff24269d894b99682bf62cc978d6c069a7",
+      "support": "Section 3(1) requires an effective licence for the vehicle in a public place. Subsection (2) provides for prescribed learner conditions."
+    },
+    "traffic-helmet": {
+      "sha256": "006d7caf8e6137f10c943c25c6ea37a0333e8f8b5af43fc7ae10273be77af970",
+      "support": "Section 129 specifies public places, age above four, prescribed protective headgear and the turban proviso. It provides for rules about younger children."
+    },
+    "traffic-seatbelt": {
+      "sha256": "1c4e64e10744bdc5df9865633915a10b5d1d7e87713125be764b762203bdda7f",
+      "support": "Section 194B(1) addresses both the driver and passengers and provides for notified state exclusions for specified transport vehicles."
+    },
+    "traffic-child-restraint": {
+      "sha256": "a6a7526f4472f32ebe36d69b2d635f8add599d3325f329c1d20fc886fc9b0140",
+      "support": "Section 194B(2) covers children who have not attained fourteen and specifies a safety belt or child restraint."
+    },
+    "traffic-insurance": {
+      "sha256": "43811e2b34ed305eeac225c23877ac3547f2ce9207ead5ff9571b6426e1259d9",
+      "support": "Section 146(1) requires insurance that complies with the third-party chapter. Subsections (2) and (3) qualify the general rule."
+    },
+    "traffic-speed": {
+      "sha256": "85670cc84639026591a8e905270714cdc9f6a9f7acbf7114bd8e0fb58bdaacaa",
+      "support": "Section 112(1) establishes applicable speeds and the central ceiling, and subsection (2) permits notified road or class limits with signs."
+    },
+    "criminal-fir-report": {
+      "sha256": "e0e0f60b4f6ea60afeaa1ea8b68872208113059bfa0a56626b62a6d7b6f4ce06",
+      "support": "BNSS Section 173(1) applies regardless of the area of the offence, and clause (ii) requires the electronic report to be signed within three days."
+    },
+    "criminal-fir-copy": {
+      "sha256": "00f7510afd127e7deab360d25a007c234163b52d886e033714a43103e25ac525",
+      "support": "BNSS Section 173(2) provides an immediate free copy to the informant or victim."
+    },
+    "criminal-arrest-grounds": {
+      "sha256": "e956339249025ef83213c044400d791ea9276c1e52ceb14ec62e5d7897ffc929",
+      "support": "BNSS Section 47(1) concerns arrest without a warrant and immediate communication of grounds or offence details."
+    },
+    "criminal-arrest-contact": {
+      "sha256": "a80282965ea5a9ad1494411a69450b75edc8556aacd0462e2018eeb6ed1b7cdd",
+      "support": "BNSS Section 48(1) requires prompt notice of the arrest and detention location. Section 48(2) requires telling the arrested person the right upon arrival."
+    },
+    "criminal-bailable": {
+      "sha256": "cdd354f00d6960e6bda1633313af6c8c4273c7152387f5ad807fb0802c7802e6",
+      "support": "BNSS Section 478(1) and its first proviso require bail when the conditions are met in bailable cases and an appearance bond when an indigent person cannot provide surety."
+    },
+    "criminal-theft": {
+      "sha256": "a9186709f0e351b384275b615d51f8fbd7c824dcdeb19a11a41ed3b79a513531",
+      "support": "BNS Section 303(1) requires moving movable property with dishonest intent to take it out of another's possession without consent."
+    },
+    "rti-file-request": {
+      "sha256": "0c559a81f148098911880f30363dfa6fc52f0bb69181e1421c81602228a910c0",
+      "support": "RTI Sections 6(1) and (2) allow written or electronic requests specifying the information. They waive reasons and limit personal details to those necessary for contact."
+    },
+    "rti-deadline": {
+      "sha256": "03114ec178663b4f6e7f028762276d5fef8f2c8e1c6ade00d1027fe77b97517b",
+      "support": "RTI Section 7(1) gives the general thirty-day rule and a forty-eight-hour life-or-liberty proviso."
+    },
+    "rti-no-reply": {
+      "sha256": "6c71a89becd2ab9c68a0d0276fa91ce19513eb041985ded203b91b9d4e265fd0",
+      "support": "RTI Section 7(2) treats failure to decide within the applicable time as refusal."
+    },
+    "rti-first-appeal": {
+      "sha256": "3ae4604d9805b2799fd4489e7880aeb36d13a9c5d408a713709cf9d9d4d931a9",
+      "support": "RTI Section 19(1) covers missed or adverse decisions, the senior officer, thirty days from expiry or decision, and acceptance for sufficient cause."
+    },
+    "rti-portal-scope": {
+      "sha256": "527ed49c978864e30b85a5f22f0f65c3af46c799fc99441ca74ff35ba43aef42",
+      "support": "The Department of Personnel and Training FAQ identifies listed central authorities and excludes state authorities including NCT Delhi."
+    },
+    "family-mutual-consent": {
+      "support": "Subsection 13B(1) provides for a joint petition and lists the period of separation, inability to live together, and mutual agreement.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "c6415b4d4e75f870c28af1847305d7ba1cda476cbb15f33ab0d8e94ada6d16b4"
+    },
+    "family-interim-maintenance": {
+      "support": "Section 24 permits an application by either spouse with insufficient independent income. It authorises proceeding expenses and monthly support, having regard to both incomes.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "cb3d2358935f9f6305647aece90f389bcd3257d874ab140f1a8f8e5c65c43172"
+    },
+    "property-project-registration": {
+      "support": "Section 3(1) covers the promoter’s marketing and sales activities. Section 3(2) lists exceptions and its clause (a) proviso allows the appropriate government to lower the small-project threshold.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "56bf53e8adfd06d76cfc073e9ebba14e60db9549e977d6a9cd3a4a858952367d"
+    },
+    "property-allottee-information": {
+      "support": "Section 19(1) covers approved plans and specifications. Section 19(2) covers the timeline and agreed amenities and services.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "5d6b810d11f11de41a52cf133af190b3eca9579c2770d8cce214ab10213e511f"
+    },
+    "employment-maternity-duration": {
+      "support": "Section 60(3) sets both maxima and the respective prenatal periods. Gazette notification S.O. 5319(E), table item 4, commenced Section 60.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "6157fe206c5ecd0c655d3186b8dc1e42112a7dc396cbbdba50d45c8406628fb2"
+    },
+    "employment-nursing-breaks": {
+      "support": "Section 66 states the two additional breaks and the age cutoff. Gazette notification S.O. 5319(E), table item 4, commenced Section 66.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "fedf9cb882cb42ed2de799a915799dcff62d46b407783f9a080a9982edcd28d6"
+    },
+    "cyber-identity-theft": {
+      "support": "Section 66C specifies dishonest or fraudulent use and lists the three types of identifiers.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "b4541023b29c18a6a084a8bbb68338c1f5cf7eeb44fc4d28acc3ec0052502460"
+    },
+    "cyber-reporting": {
+      "support": "The Ministry’s parliamentary reply identifies the portal, the purpose of immediate financial fraud reporting, and helpline 1930.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "24739a0c7fbf45b82de03aa7c4d367bfd7cc46521f392d434648269a695c6b17"
+    },
+    "contracts-validity": {
+      "support": "Section 10 states the conditions and preserves laws requiring writing, witnessing or registration.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "16cdc690186356c304406e96e2c628e5bf2cfc94c287ebabdb620890992ba2bd"
+    },
+    "contracts-capacity": {
+      "support": "Section 11 lists age of majority under the applicable law, soundness of mind, and absence of disqualification.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "b611259b8c9b019810ff6922d64454b360fb10c081beaed583e56ee5394add9d"
+    },
+    "corporate-formation": {
+      "support": "Clauses (a)–(c) give the three subscriber counts and identify a One Person Company as private. The opening and closing words establish lawful purpose and registration.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "ad19fc3824ce752af0b0987427fa522f0edcd3b7bd26dca6a8a2652fd5fc3a4e"
+    },
+    "corporate-effect": {
+      "support": "Section 9 connects corporate status and listed capacities to the incorporation date in the certificate.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "28f6990511d99900d9622b3481b600928b587b48b087118af8109ab71ccc0215"
+    },
+    "environment-standards": {
+      "support": "Section 3(2)(iii) covers environmental quality. Section 3(2)(iv) and its proviso cover emission or discharge standards and allow differentiation by source.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "18e368821947b6534980fb8f7b6a18094610cbc2af4a44c7546ef7f8a0b268ee"
+    },
+    "environment-directions": {
+      "support": "Section 5 makes written directions binding and its explanation covers closure, prohibition, regulation and utility restrictions.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "03e3f0cbe7dc21ebb6f8dc8bbaa5dc48d670dcf0bfff4537880dbfd81eb4c957"
+    },
+    "ip-copyright-term": {
+      "support": "Section 22 defines the covered works, ties the term to the next calendar year after death, and identifies the last surviving author for joint works.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "817102df6cfdaec86b78eb2aa28e689331556738d3f6299d5075dc0a963fdc2e"
+    },
+    "ip-copyright-rights": {
+      "support": "Section 14 defines the exclusive right to do or authorise covered acts in relation to the work or a substantial part. Clauses 14(a)(i), (v) and (vi) cover reproduction, translation and adaptation.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "ff002245d40b367a47293320d7a23b88a338c2df52c10de62ebf869982eb85bd"
+    },
+    "consumer-district-fee": {
+      "support": "Rule 2 substitutes the Rule 7(2) table. Rows 1–4 list these four amounts for the stated value paid as consideration.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "95dbeb839e00b3c6a2b70c03cd42b21f5aa9f691560b153f62f72b490703fe4a"
+    },
+    "rti-central-application-fee": {
+      "support": "Rule 3 prescribes ₹10. Rule 5 exempts applicants below poverty line who submit a certificate copy.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "dcc487225badc7dcebf0e9d403a6f18237ecfba684def81d4ef1527e6ff182cc"
+    },
+    "rti-central-first-appeal-fee": {
+      "support": "Item 18 says no payment is required for filing the first appeal, and item 2 limits the portal to Government of India public authorities.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "b499995bce6715a75308d8da8bf7612ba80bcb43ac9a880bd7931e182c062787"
+    },
+    "rti-maharashtra-application-fee": {
+      "support": "The July notification supersedes the June notification. Rule 3(a) requires a ₹10 application fee.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "a972657a84375a07d10627c442dc9ada70f41faf2468c609a23ceb490743c2e7"
+    },
+    "rti-maharashtra-first-appeal-fee": {
+      "support": "Rule 5(1) requires a ₹20 fee for a first appeal to the concerned appellate authority.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "d562bcddc28a14dea602df226dfaf4f65b0a33bcc885fa9548b5291f43eaa15e"
+    },
+    "rti-maharashtra-second-appeal-fee": {
+      "support": "Rule 5(2) requires a ₹20 fee for a second appeal to the State Information Commission.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "e56c3616906b5ff766c0f99059c730aa7f5f536bc0afab3c2eb9c5277cffb277"
+    },
+    "family-waiting-waiver": {
+      "support": "Paragraphs 20–23 discuss the Amardeep Singh factors, explain why they are illustrative, and confirm case-specific judicial discretion under Section 13B(2).",
+      "reviewed_on": "2026-12-11",
+      "sha256": "de4839b71eacb4f479f71a83071983830508113c921d4148b38907cfc5aa3a1c"
+    },
+    "ip-copyright-posthumous": {
+      "support": "Section 24(1) specifies the covered works, existing copyright at the relevant death, the publication conditions, the earlier adaptation rule and the 60-year calculation. Section 24(2) adds a deemed-publication rule for public performances and sales of recordings.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "691a4a3e8f0afd7bef0c322d13f43c838889e75c7b2b697f724bc558cde91817"
+    },
+    "rti-maharashtra-one-subject": {
+      "support": "Rule 3(b) states one subject and an ordinary limit of 150 words. Its proviso describes how the officer may handle a multi-subject request.",
+      "reviewed_on": "2026-12-11",
+      "sha256": "a3ad390edcec5e52e73e9fd46ac094505a8d15e300367b6992e7be929ed68f04"
+    },
+    "nalsa-legal-aid-navigation": {
+      "support": "The official NALSA Legal Aid directory lists navigation for eligibility and applying for legal aid, without deciding personal eligibility.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "7f3bed449e616a31d69ec0516db93f4842f738348ac8c4194d50908c7f237294"
+    },
+    "copyright-photo-ownership": {
+      "support": "Section 17 names the default owner and the paid commission exception, expressly subject to clause (a).",
+      "reviewed_on": "2026-12-12",
+      "sha256": "67c81b4d87ac8bd02576b182d907791364faa2f932032f35af59d270801b1dfa"
+    },
+    "copyright-photo-reuse": {
+      "support": "Sections 13 and 14(c) cover artistic works and the owner's exclusive rights, subject to the Act. The ownership and permission checks are informational, with no conclusion about infringement.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "821b5cd7b98a338a62c009fc33bca533dcc676386c9880c7a6d39614c7d5b1b4"
+    },
+    "sscode-gig-schemes": {
+      "support": "Sections 113 and 114 distinguish registration, the power to notify schemes, and categories of benefits.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "93ecbe70b4e97e2e81a32adfce489004f40619bd9c1b3ae5ca182936e9b8a286"
+    },
+    "eshram-platform-navigation": {
+      "support": "Paragraphs 3 and 4 describe registration, the UAN and checking eligibility; the letter does not declare that every registrant receives each benefit.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "1e3ec357dfc478e75eab68783f750c2c5ab544ad5cac6cf4b5e8d4787d544073"
+    },
+    "companies-director-duties": {
+      "support": "Section 166(2)–(4) specifies good faith, care and independent judgment, and actual or potential conflicts.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "47f3eebc19310b7dde89c61988000edf3c59f5750961fa83cd90668ae1eeb04e"
+    },
+    "maharera-registered-filing": {
+      "support": "FAQ 22 cites Section 31 and Maharashtra Rule 6, identifies eligible filers and lists information requested by the online form.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "29ec51e5ba866606c102c7d4b990b2e262bcb01b1e87137d4b95b0444b1acc1f"
+    },
+    "mh-rti-paper-filing": {
+      "support": "Rule 3(a) specifies plain paper, the relevant officer and Annexure A. The annexure appears on PDF page 9.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "33ccf2cef636f90b840d69dc44cf74c038f9363d731b37c9796eed5fb265f485"
+    },
+    "rti-online-wrong-authority": {
+      "support": "The official FAQ covers Submit Request, how the wrong central authority transfers an application, and how requests for state authorities are returned.",
+      "reviewed_on": "2026-12-12",
+      "sha256": "c8b3af80e56a150f74a814aacd9f3856cee09e6d9cef7529d4790c3073a28bd1"
+    }
+  }
+}

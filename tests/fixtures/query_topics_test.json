@@ -1,0 +1,50 @@
+{
+  "refunds": [
+    "The parcel went back two weeks ago and I'm still waiting on my refund.",
+    "Instead of returning my money, the marketplace gave me a coupon.",
+    "Can I take these shoes back and get a refund even if I lost the receipt?",
+    "The company kept my deposit after I cancelled the booking.",
+    "Will the shop accept a return if the seal is open?",
+    "I received a partial refund and want the rest of my money."
+  ],
+  "defective_goods": [
+    "The touchscreen on my new phone stopped responding immediately.",
+    "The glass panel on the oven arrived cracked.",
+    "Is an electric iron that keeps cutting out a defective product?",
+    "The blender won't start even after the shop attempted a repair.",
+    "One of the handles snapped the first time I used the suitcase.",
+    "My new speaker is faulty and I need a replacement."
+  ],
+  "misleading_ads": [
+    "The advert said the subscription was free but left out a monthly charge.",
+    "A seller posted an advertisement with before and after pictures that were edited.",
+    "The ad's half-price claim was based on a price nobody had ever paid.",
+    "They paid an influencer to recommend the brand without marking it sponsored.",
+    "Can a business lie about where its products are made in a commercial?",
+    "The promotion said all items are discounted but most were excluded."
+  ],
+  "filing": [
+    "Can a buyer file directly with the District Commission?",
+    "Can a consumer group submit a case for multiple buyers?",
+    "What papers must be uploaded when lodging a complaint electronically?",
+    "Which consumer commission do I approach to start a case?",
+    "How much does it cost to submit a formal consumer complaint?",
+    "How do I lodge a complaint if the seller is in another state?"
+  ],
+  "helpline": [
+    "I want to speak to someone at the National Consumer Helpline before filing.",
+    "Which number do I dial to register a grievance without going to a commission?",
+    "Can I check my National Consumer Helpline docket online?",
+    "Does the helpline offer help over WhatsApp in Hindi?",
+    "Is 1915 a free call from a mobile phone?",
+    "Where can I reach NCH if I don't want to phone them?"
+  ],
+  "other": [
+    "How can I file a complaint about illegal parking near my house?",
+    "What happens if my landlord won't return the rent deposit?",
+    "Is the cinema open on Sundays?",
+    "What is protection against hazardous goods as a general consumer right?",
+    "Can you help with this legal issue?",
+    "Explain orbital mechanics for a Mars mission."
+  ]
+}
