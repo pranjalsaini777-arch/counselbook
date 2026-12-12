@@ -416,13 +416,19 @@ form.addEventListener('submit', async event => {
   scrollToLatest();
 
   try {
-    const response = await fetch(form.getAttribute('action'), {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({question, area: requestedArea, history}),
-    });
-    const data = await response.json();
-    if (!response.ok) throw new Error(data.error || 'The request failed.');
+    const payload = {question, area: requestedArea, history};
+    let data;
+    if (window.browserChat) {
+      data = await window.browserChat(payload);
+    } else {
+      const response = await fetch(form.getAttribute('action'), {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(payload),
+      });
+      data = await response.json();
+    }
+    if (data.error) throw new Error(data.error);
     if (!answer.isConnected) return;
     const followAnswer = thread.scrollHeight - thread.clientHeight - thread.scrollTop < 40;
     showAnswer(answer, data);

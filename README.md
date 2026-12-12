@@ -1,6 +1,10 @@
-# India Legal Information Assistant
+# Counselbook · India Legal Information Assistant
 
-A local RAG chatbot for selected questions across 12 Indian law fields. It searches the selected legal library, checks what the sources cover, and assembles plain-language answers with clickable official citations.
+A RAG chatbot for selected questions across 12 Indian law fields. It searches the selected legal library, checks what the sources cover, and assembles plain-language answers with clickable official citations.
+
+**[Try the live demo](https://pranjalsaini777-arch.github.io/counselbook/)**
+
+The demo runs the same local Python retrieval and evidence checks in your browser. The first question can take longer while the runtime and embedding model load. Chat processing and history stay in the browser, and the demo works without an API key.
 
 ## Current scope
 
@@ -24,6 +28,8 @@ py app.py
 Then open [the local chat](http://127.0.0.1:8000). The first command downloads about 8 MB of model files and checks their SHA-256 digests. Run it once per checkout. The app uses Python's standard library and was tested with Python 3.13. On systems without the `py` launcher, use `python` or `python3`. If the embedding files are unavailable, the terminal reports that the app is using TF-IDF.
 
 The browser assets in `web/` ship with the app. Source Serif 4, Inter, and JetBrains Mono are served locally with their font licenses in `web/fonts/`.
+
+For the static browser build, run `py browser_demo.py work/counselbook-pages` from a checkout. The public demo is published from `gh-pages`. The browser loads pinned [Pyodide](https://pyodide.org/en/0.27.7/usage/downloading-and-deploying.html) and the pinned [Potion embedding files](https://huggingface.co/minishlab/potion-base-2M). If the embedding files are unavailable, search falls back to TF-IDF.
 
 The local answer mode requires no API key. To enable optional claim ordering, set these environment variables in PowerShell before starting `app.py`:
 
