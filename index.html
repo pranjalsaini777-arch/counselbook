@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f5efe2">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="description" content="Ask about Indian law in Counselbook and open the official sources behind an answer.">
+  <title>Counselbook · India Legal Information Assistant</title>
+  <link rel="stylesheet" href="./assets/counselbook.css">
+  <script src="./assets/demo.js" defer></script>
+  <script src="./assets/chat.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to chat</a>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="Chat sidebar" hidden>
+      <div class="sidebar-heading">
+        <p class="brand"><span class="brand-mark" aria-hidden="true">§</span> Counselbook</p>
+        <button class="icon-button sidebar-close" id="close-sidebar" type="button" aria-label="Close sidebar">
+          <span class="close-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+      <button class="new-chat" id="new-chat" type="button"><span aria-hidden="true">+</span> New chat</button>
+      <section class="history" aria-labelledby="history-title">
+        <h2 class="eyebrow" id="history-title">Recent chats</h2>
+        <p class="history-note" id="history-empty">No saved conversations.</p>
+        <ul class="history-list" id="recent-chats" hidden></ul>
+      </section>
+      <div class="sidebar-footer">
+        <button class="sidebar-library" id="open-sources" type="button" aria-haspopup="dialog" aria-controls="citation-dialog">Source library</button>
+        <a href="https://nalsa.gov.in/legal-aid/" target="_blank" rel="noreferrer">Find legal aid <span aria-hidden="true">↗</span></a>
+        <p class="history-note" id="history-storage" role="status"></p>
+      </div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+
+    <main class="chat-main" id="main" tabindex="-1">
+      <header class="topbar">
+        <div class="topbar-heading">
+          <button class="icon-button" id="toggle-sidebar" type="button" aria-label="Toggle chat sidebar" aria-controls="sidebar" aria-expanded="true">
+            <span class="panel-icon" aria-hidden="true"></span>
+          </button>
+          <span class="topbar-brand">Counselbook</span>
+          <span class="topbar-context">Legal assistant</span>
+        </div>
+      </header>
+
+      <div class="thread-scroll" id="thread-scroll">
+        <div class="thread-content">
+          <section class="starter" id="starter-prompts" aria-labelledby="starter-title" data-enter>
+            <h1 id="starter-title">Ask about Indian law</h1>
+            <details class="examples" id="examples">
+              <summary>Sample questions</summary>
+              <div class="sample-ledger">
+                <button class="sample" type="button" data-sample="consumer" data-featured>
+                  <span class="sample-text">What is the deadline to file a consumer complaint?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="traffic" data-featured>
+                  <span class="sample-text">Does a pillion rider need a helmet?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="criminal" data-featured>
+                  <span class="sample-text">Can the victim get a free copy of the FIR?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="rti" data-featured>
+                  <span class="sample-text">How long does an RTI response take?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="consumer" hidden>
+                  <span class="sample-text">Who can file a complaint under Section 35?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="traffic" hidden>
+                  <span class="sample-text">Do passengers need seat belts?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="criminal" hidden>
+                  <span class="sample-text">Can my family be notified if I am arrested?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="rti" hidden>
+                  <span class="sample-text">How do I appeal?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="consumer" hidden>
+                  <span class="sample-text">What fee do I have to pay for a District Commission complaint?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="rti" hidden>
+                  <span class="sample-text">What is the first RTI appeal fee for a Maharashtra state department?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="family" hidden>
+                  <span class="sample-text">Can spouses file jointly for divorce by mutual consent under the Hindu Marriage Act?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="property" hidden>
+                  <span class="sample-text">Must a real estate project be registered under RERA before advertising?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="employment" hidden>
+                  <span class="sample-text">How many weeks of maternity leave does the Code on Social Security allow?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="cyber" hidden>
+                  <span class="sample-text">Where can I report online financial fraud?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="contracts" hidden>
+                  <span class="sample-text">What makes an agreement a valid contract under the Indian Contract Act?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="corporate" hidden>
+                  <span class="sample-text">Can one person form a One Person Company?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="environment" hidden>
+                  <span class="sample-text">Who can set pollution standards under the Environment Protection Act?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="sample" type="button" data-sample="ip" hidden>
+                  <span class="sample-text">How long does copyright last for a book published during its author's lifetime?</span>
+                  <span class="sample-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+            </details>
+          </section>
+          <div id="chat" role="log" aria-label="Legal conversation" aria-relevant="additions text"></div>
+        </div>
+      </div>
+
+      <div class="composer-dock">
+        <form id="ask-form" class="composer" action="/api/chat" method="post">
+          <label class="message-label" for="question">Your legal question</label>
+          <textarea id="question" name="question" rows="1" maxlength="2000" autocomplete="off" required></textarea>
+          <div class="composer-actions">
+            <div class="area-picker">
+              <label for="area-select">Area of law</label>
+              <select id="area-select" name="area"><option value="auto">Auto-detect</option><option value="consumer">Consumer rights</option><option value="traffic">Traffic law</option><option value="criminal">Criminal law and procedure</option><option value="rti">Right to Information</option><option value="family">Family law</option><option value="property">Property and housing</option><option value="employment">Employment law</option><option value="cyber">Cyber law</option><option value="contracts">Contract law</option><option value="corporate">Company law</option><option value="environment">Environmental law</option><option value="ip">Intellectual property</option></select>
+            </div>
+            <button id="send" class="primary-button" type="submit" aria-label="Ask question" disabled>
+              <span class="send-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </form>
+        <p class="research-note">General legal information</p>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="inspector" aria-labelledby="citation-title" id="citation-dialog">
+    <header class="inspector-header">
+      <h2 id="citation-title">Sources</h2>
+      <form method="dialog">
+        <button class="icon-button" type="submit" aria-label="Close sources" autofocus><span class="close-icon" aria-hidden="true"></span></button>
+      </form>
+    </header>
+    <div class="inspector-content">
+      <section id="answer-sources" aria-label="Answer sources" hidden>
+        <ul class="reference-list" id="answer-references"></ul>
+      </section>
+      <section id="pinned-section" aria-labelledby="pinned-title" hidden>
+        <h3 class="eyebrow" id="pinned-title">Pinned sources</h3>
+        <ul class="reference-list" id="pinned-references"></ul>
+      </section>
+      <details class="official-sources" id="official-sources">
+        <summary>Official source library</summary>
+        <ul>
+          <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/15256?sam_handle=123456789%2F1362&amp;view_type=browse" target="_blank" rel="noreferrer">Consumer Protection Act, 2019</a></li>
+          <li><a href="https://consumeraffairs.gov.in/index.php/pages/consumer-protection-acts" target="_blank" rel="noreferrer">Consumer Affairs Acts and Rules</a></li>
+          <li><a href="https://consumeraffairs.gov.in/index.php/pages/nch" target="_blank" rel="noreferrer">National Consumer Helpline</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/1798/1/eng.pdf" target="_blank" rel="noreferrer">Motor Vehicles Act, 1988</a></li>
+          <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/20099?view_type=browse" target="_blank" rel="noreferrer">Bharatiya Nagarik Suraksha Sanhita, 2023</a></li>
+          <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/20062?view_type=browse" target="_blank" rel="noreferrer">Bharatiya Nyaya Sanhita, 2023</a></li>
+          <li><a href="https://www.rtionline.gov.in/faq.php" target="_blank" rel="noreferrer">RTI Online FAQ</a></li>
+          <li><a href="https://dopt.gov.in/sites/default/files/RTIRules_2012_English_0.pdf#page=2" target="_blank" rel="noreferrer">Central Right to Information Rules, 2012</a></li>
+          <li><a href="https://sic.maharashtra.gov.in/SITE/PDF/Maharashtra_RTI_Rules_2026.pdf#page=7" target="_blank" rel="noreferrer">Maharashtra Right to Information Rules, 2026 (7 July notification)</a></li>
+          <li><a href="https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf#page=2" target="_blank" rel="noreferrer">Consumer Commission complaint fee table</a></li>
+          <li><a href="https://webapi.sci.gov.in/supremecourt/2021/29132/29132_2021_38_3_32025_Judgement_11-Dec-2021.pdf#page=9" target="_blank" rel="noreferrer">Amit Kumar v. Suman Beniwal (Supreme Court)</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf" target="_blank" rel="noreferrer">Hindu Marriage Act, 1955</a></li>
+          <li><a href="https://upload.indiacode.nic.in/showfile?actid=AC_CEN_17_19_00033_201616_1517807328405&amp;filename=a2016-16.pdf&amp;type=actfile" target="_blank" rel="noreferrer">Real Estate (Regulation and Development) Act, 2016</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/16823/1/aA2020-36.pdf" target="_blank" rel="noreferrer">Code on Social Security, 2020</a></li>
+          <li><a href="https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_76_00001_200021_1517807324077&amp;filename=a2000-21.pdf&amp;type=actfile" target="_blank" rel="noreferrer">Information Technology Act, 2000</a></li>
+          <li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287039&amp;lang=1&amp;reg=48" target="_blank" rel="noreferrer">Ministry of Home Affairs, National Cyber Crime Data</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf" target="_blank" rel="noreferrer">Indian Contract Act, 1872</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/15198/1/the_companies_act%2C_2013_no._18_of_2013_date_29.08.2013.pdf" target="_blank" rel="noreferrer">Companies Act, 2013</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/12848/1/the_environment_protection_act_1986_no._29_of_1986_date_23.05.1986.pdf" target="_blank" rel="noreferrer">Environment (Protection) Act, 1986</a></li>
+          <li><a href="https://www.indiacode.nic.in/bitstream/123456789/1367/5/a1957-14.pdf" target="_blank" rel="noreferrer">Copyright Act, 1957</a></li>
+          <li><a href="https://nalsa.gov.in/legal-aid/" target="_blank" rel="noreferrer">National Legal Services Authority</a></li>
+        </ul>
+      </details>
+    </div>
+    <div id="pin-announcement" class="sr-only" role="status"></div>
+  </dialog>
+  <dialog class="history-dialog" id="delete-chat-dialog" aria-labelledby="delete-chat-title" aria-describedby="delete-chat-copy">
+    <form method="dialog">
+      <h2 id="delete-chat-title">Delete this chat?</h2>
+      <p id="delete-chat-copy">This removes the conversation from this browser.</p>
+      <div class="history-dialog-actions">
+        <button class="history-action" type="submit" value="cancel" autofocus>Cancel</button>
+        <button class="history-action delete-action" type="submit" value="delete">Delete chat</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
